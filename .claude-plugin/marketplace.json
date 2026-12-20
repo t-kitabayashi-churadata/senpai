@@ -1,0 +1,13 @@
+{
+  "name": "senpai",
+  "owner": {
+    "name": "t-kitabayashi-churadata"
+  },
+  "plugins": [
+    {
+      "name": "senpai",
+      "source": "./",
+      "description": "シニアエンジニアの観点。開発の進め方(software-factory)と、根拠の示し方と報告の書き方の規範(EVIDENCE.md)を、どの依頼でも常に守らせる"
+    }
+  ]
+}

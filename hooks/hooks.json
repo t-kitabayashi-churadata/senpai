@@ -1,0 +1,15 @@
+{
+  "description": "会話の開始のたびに、行動規範 EVIDENCE.md の全文を AI に渡す",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/session-start.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
