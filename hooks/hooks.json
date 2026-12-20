@@ -1,5 +1,5 @@
 {
-  "description": "会話の開始のたびに、行動規範 EVIDENCE.md の全文を AI に渡す",
+  "description": "会話の開始のたびに行動規範 EVIDENCE.md の全文を渡す。質問の前と返答の終わりに、規範の守り忘れを機械的に確かめる",
   "hooks": {
     "SessionStart": [
       {
@@ -7,6 +7,27 @@
           {
             "type": "command",
             "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/session-start.sh\""
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/ask-reason-check.sh\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/state-stale-check.sh\""
           }
         ]
       }
