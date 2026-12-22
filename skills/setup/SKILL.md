@@ -20,9 +20,10 @@ disable-model-invocation: true
    - `~/.claude/skills/software-factory`
    - `~/.claude/skills/question-writing`
    - `~/.claude/skills/strict-code-review`
-2. EVIDENCE.md の読み込みを探す。次のファイルで、`EVIDENCE.md` という文字列を `grep -n` で調べる。
+2. EVIDENCE.md の読み込みを探す。次のファイルで、行頭が `@` で `EVIDENCE.md` を含む行を、`grep -n -E '^@.*EVIDENCE\.md'` で調べる。パスとして書かれた言及は、読み込みではないので数えない。
    - `~/.claude/CLAUDE.md`
    - 作業中のプロジェクトの `CLAUDE.md`(あれば)
+   取り込んでいる別ファイル(`@` で始まる行の指す先)がある場合は、その中も同じ条件で調べる。
 3. 確認を省略する設定と、hook の無効化を探す。次のファイルで、`bypassPermissions` と `disableAllHooks` を `grep -n` で調べる。
    - `~/.claude/settings.json`、`~/.claude/settings.local.json`
    - 作業中のプロジェクトの `.claude/settings.json`、`.claude/settings.local.json`(あれば)
