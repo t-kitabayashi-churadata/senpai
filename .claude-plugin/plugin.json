@@ -1,6 +1,6 @@
 {
   "name": "senpai",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "シニアエンジニアの観点。開発の進め方(software-factory)と、根拠の示し方と報告の書き方の規範(EVIDENCE.md)を、どの依頼でも常に守らせる",
   "license": "MIT"
 }

@@ -2,6 +2,12 @@
 
 版番号は、`.claude-plugin/plugin.json` の `version` と一致させる。更新のたびに、この文書へ書く。
 
+## 1.2.0
+
+- `setup`: レトロスペクティブの結果の保存先を、利用者が選べるように変更。選んだ場所は、`~/.claude/.software-factory/設定.md` に記録する。選ばなければ、従来の `~/.claude/.software-factory/retro/` を使う。保存先を変えても、既存のファイルは自動で移さない。
+- `setup`: EVIDENCE.md の読み込みの重複検出を廃止。
+- `software-factory`: 全体の見直し項目の読み書きを、設定した保存先に従うように変更。
+
 ## 1.1.1
 
 プロンプト監査の指摘を反映する。
